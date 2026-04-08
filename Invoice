@@ -3,3 +3,5 @@ sum=sum+item
 print sum
 tax=sum+sum*5/100
 print tax
+discount=sum-sum*10/100
+print discount
