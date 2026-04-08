@@ -1,3 +1,5 @@
 read items from 1 to n
 sum=sum+item
 print sum
+tax=sum+sum*5/100
+print tax
